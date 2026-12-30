@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this educational case study and preserve contributor attribution."
+title: "SME Security Baseline & CIA Assessment"
+type: software
+authors:
+  - name: "Mahmoud Shaker"
+  - name: "Ammar Yasser"
+  - name: "Mustafa Nabil"
+  - name: "Beshoy Khalil"
+  - name: "Ebram Amir"
+  - name: "Yehya Mohamed"
+abstract: "Synthetic-data cybersecurity risk assessment with editable workbooks for asset inventory, CIA analysis, risk scoring, control mapping, remediation planning and validation."
+keywords: [cybersecurity, risk assessment, CIA triad, ISO/IEC 27001, NIST CSF, healthcare security]

@@ -1,0 +1,32 @@
+{
+  "generated_utc": "2026-12-30",
+  "source": "Final academic project package (local source)",
+  "source_package_manifest": {
+    "valid": 15,
+    "stale_entries": 1,
+    "stale_file": "AI_Use_Disclosure.txt"
+  },
+  "raw_evidence_manifest": {
+    "valid": 12,
+    "invalid": 0
+  },
+  "cross_checked_files": 9,
+  "excluded": [
+    "Phase 1/Phase 2 academic report",
+    "Executive summary PDF extracted from academic report",
+    "Contribution ledger with student IDs and workload-hour estimates",
+    "Peer evaluation templates",
+    "AI use disclosure draft",
+    "Raw evidence archive and historical original validation workbook",
+    "Archive folder and old ZIPs"
+  ],
+  "publication_edits": [
+    "Removed named attribution from threat_vulnerability_analysis.xlsx and replaced it with a generic role",
+    "Replaced named validation contributor references in validation_cases.xlsx with role labels",
+    "Added abbreviated contributor attribution to README.md, CONTRIBUTORS.md and CITATION.cff",
+    "Changed the project owner's published name to Mahmoud Shaker as explicitly requested",
+    "Removed course identifier references from public-release documentation and metadata"
+  ],
+  "permissions": "Public-release preparation approved by the project owner. No open license applied; contributor and third-party reuse permissions are not represented by this audit.",
+  "caution": "Synthetic educational material only. No student IDs, personal contact details, or workload-hour estimates are intended for publication."
+}
